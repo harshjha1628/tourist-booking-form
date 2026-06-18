@@ -1,0 +1,102 @@
+/* Background aur layout */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Form Card */
+.tour-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 600px; /* Bade screen par form kitna faila rahega */
+}
+
+/* Header Styling */
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h2 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+.form-header p {
+    color: #7f8c8d;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+/* Flexbox for side-by-side inputs */
+.form-row {
+    display: flex;
+    gap: 20px; /* Do fields ke beech ka gap */
+    margin-bottom: 20px;
+}
+
+/* Har input group container */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Space barabar baantne ke liye */
+}
+
+.full-width {
+    margin-bottom: 20px;
+}
+
+/* Labels aur Inputs ki styling */
+label {
+    font-size: 14px;
+    color: #34495e;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Focus effect jab tum type karte ho */
+input:focus, select:focus, textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Main Button */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #27ae60;
+}

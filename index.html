@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Booking Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tour-container">
+        <div class="form-header">
+            <h2>🌍 Explore The World</h2>
+            <p>Book your dream vacation with us today!</p>
+        </div>
+
+        <form>
+            <!-- Personal Details Row -->
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="e.g. Harsh Kumar Jha" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+            </div>
+
+            <!-- Phone and Destination Row -->
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+91 xxxxx xxxxx" required>
+                </div>
+                <div class="input-group">
+                    <label for="destination">Dream Destination</label>
+                    <select id="destination" required>
+                        <option value="" disabled selected>Select a place...</option>
+                        <option value="goa">Goa, India</option>
+                        <option value="bali">Bali, Indonesia</option>
+                        <option value="swiss">Swiss Alps, Switzerland</option>
+                        <option value="japan">Kyoto, Japan</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Dates and Travelers Row -->
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="date">Travel Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="input-group">
+                    <label for="travelers">Number of Travelers</label>
+                    <input type="number" id="travelers" min="1" max="20" placeholder="1" required>
+                </div>
+            </div>
+
+            <!-- Textarea for special requests -->
+            <div class="input-group full-width">
+                <label for="requests">Special Requests (Optional)</label>
+                <textarea id="requests" rows="4" placeholder="Any dietary requirements or specific places to visit?"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+        </form>
+    </div>
+
+</body>
+</html>
